@@ -29,3 +29,7 @@ Without a camera: drag to spin, scroll to resize, double-click to explode.
 ## Tuning
 
 Constants at the top of the script control particle count, pinch thresholds, charge time, reform delay, scale limits and the colour palette.
+
+## Author
+
+[kunalpawar8788](https://github.com/kunalpawar8788)
